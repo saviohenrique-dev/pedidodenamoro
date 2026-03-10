@@ -1,0 +1,26 @@
+.btn{
+background-color: rgb(228, 36, 36);
+color: rgb(255, 255, 255);
+width: 150px;
+height: 90px;
+border-radius: 30px;
+border-color: brown;
+font-size: 20px;
+}
+.image{
+    width: 500px;
+    height: 700px;
+}
+.texto{
+    font-size: 60px;
+    color: brown;
+}
+.conteudo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.estrutura-image{
+    padding: 20px;
+}
